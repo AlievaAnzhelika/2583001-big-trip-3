@@ -1,7 +1,7 @@
 # Проект «Большое путешествие»
 
 * Студент: [Полина Мильниченко](https://up.htmlacademy.ru/ecmascript-individual/3/user/2583001).
-* Наставник: `Неизвестно`.
+* Наставник: [Евгений Лепёшкин](https://htmlacademy.ru/profile/spearance).
 
 ---
 
